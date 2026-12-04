@@ -100,11 +100,4 @@ Sistema desenvolvido para organizar o processo de matrículas, com regras de pri
 
 🚀 Obrigado por visitar meu perfil!
 
----
-
-> "A melhor maneira de aprender programação é construindo."
-
-\<p align="center">
-&#x20; Obrigado por visitar meu perfil! 🚀
-\</p>
 
