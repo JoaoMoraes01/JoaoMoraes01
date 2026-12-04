@@ -86,20 +86,19 @@ Sistema desenvolvido para organizar o processo de matrículas, com regras de pri
 
 ---
 
-## 📊 Estatísticas do GitHub
+---
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
+## 📊 GitHub & Desenvolvimento
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true)
+\<p align="center">   \<img src="[https://img.shields.io/badge/Projetos-em%20desenvolvimento-2ea44f?style=for-the-badge&logo=github](https://img.shields.io/badge/Projetos-em%20desenvolvimento-2ea44f?style=for-the-badge\&logo=github)"/>   \<img src="[https://img.shields.io/badge/Aprendizado-contínuo-blue?style=for-the-badge](https://img.shields.io/badge/Aprendizado-contínuo-blue?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Foco-Python%20%7C%20IA-purple?style=for-the-badge](https://img.shields.io/badge/Foco-Python%20%7C%20IA-purple?style=for-the-badge)"/> \</p>
+
+\<p align="center">   🚀 Sempre aprendendo, experimentando e desenvolvendo novos projetos. \</p>
 
 ---
 
-## 📈 Minha atividade no GitHub
+> "A melhor maneira de aprender programação é construindo."
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&theme=tokyo-night&hide_border=true)
+\<p align="center">
+&#x20; Obrigado por visitar meu perfil! 🚀
+\</p>
 
----
-
-* "A melhor maneira de aprender programação é construindo." *
-
-🚀 Obrigado por visitar meu perfil!
