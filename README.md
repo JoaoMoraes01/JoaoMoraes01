@@ -88,11 +88,21 @@ Sistema desenvolvido para organizar o processo de matrículas, com regras de pri
 
 ---
 
+---
+
 ## 📊 GitHub & Desenvolvimento
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Projetos-em%20desenvolvimento-2ea44f?style=for-the-badge&logo=github](https://img.shields.io/badge/Projetos-em%20desenvolvimento-2ea44f?style=for-the-badge\&logo=github)"/>   \<img src="[https://img.shields.io/badge/Aprendizado-contínuo-blue?style=for-the-badge](https://img.shields.io/badge/Aprendizado-contínuo-blue?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Foco-Python%20%7C%20IA-purple?style=for-the-badge](https://img.shields.io/badge/Foco-Python%20%7C%20IA-purple?style=for-the-badge)"/> \</p>
+![Projetos](https://img.shields.io/badge/Projetos-em_desenvolvimento-2ea44f?style=for-the-badge&logo=github)
+![Aprendizado](https://img.shields.io/badge/Aprendizado-cont%C3%ADnuo-blue?style=for-the-badge)
+![Foco](https://img.shields.io/badge/Foco-Python_%7C_IA-purple?style=for-the-badge)
 
-\<p align="center">   🚀 Sempre aprendendo, experimentando e desenvolvendo novos projetos. \</p>
+🚀 Sempre aprendendo, experimentando e desenvolvendo novos projetos.
+
+---
+
+> "A melhor maneira de aprender programação é construindo."
+
+🚀 Obrigado por visitar meu perfil!
 
 ---
 
