@@ -86,10 +86,6 @@ Sistema desenvolvido para organizar o processo de matrículas, com regras de pri
 
 ---
 
----
-
----
-
 ## 📊 GitHub & Desenvolvimento
 
 ![Projetos](https://img.shields.io/badge/Projetos-em_desenvolvimento-2ea44f?style=for-the-badge&logo=github)
